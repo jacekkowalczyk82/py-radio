@@ -1,4 +1,15 @@
 #!/bin/bash
+
+# Initialize conda for this shell session
+# This ensures 'conda activate' works even if the script is run non-interactively
+eval "$(conda shell.bash hook)"
+
+# Activate the specific environment
+conda activate py-radio-env-312
+
+conda info |grep active 
+
+
 echo "Installing dependencies..."
 pip3 install -r requirements.txt
 
