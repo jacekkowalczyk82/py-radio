@@ -12,14 +12,43 @@ simple online radio player python app
 
 
 
-## Additional supported stations
+## Supported radio stations
 
-* [Program 1](https://stream11.polskieradio.pl/pr1/pr1.sdp/playlist.m3u8)
-* [Program 2](https://stream12.polskieradio.pl/pr2/pr2.sdp/playlist.m3u8)
-* [Program 3](https://stream13.polskieradio.pl/pr3/pr3.sdp/playlist.m3u8)
-* [Eska Rock](http://ic1.smcdn.pl/5990-1.mp3)
-* [Radio Parada](http://stream4.nadaje.com:15274/live)
-* [Radio Żak](http://poznan2.radio.pionier.net.pl:8000/pl/radiozak.ogg)
+| Station name | Card icon | Stream URL |
+| --- | --- | --- |
+| RMF FM | `RMF FM` | `http://31.192.216.5/rmf_fm` |
+| VOX FM | `VOX` | `https://waw.ic.smcdn.pl/3990-2.aac` |
+| PR 24 | `PR24` | `http://stream3.polskieradio.pl:8080/` |
+| Polskie Radio Kierowcow | `PRK` | `https://stream10.polskieradio.pl/prk/rdk.sdp/playlist.m3u8` |
+| Program 1 | `PR1` | `https://stream11.polskieradio.pl/pr1/pr1.sdp/playlist.m3u8` |
+| Program 2 | `PR2` | `https://stream12.polskieradio.pl/pr2/pr2.sdp/playlist.m3u8` |
+| Program 3 | `PR3` | `https://stream13.polskieradio.pl/pr3/pr3.sdp/playlist.m3u8` |
+| WNET | `WNET` | `http://audio.radiownet.pl:8000/stream64` |
+| Republika | `REP` | `https://stream.radiotvrepublika.pl:8100/mp3` |
+| !ANTY! Radio | `!ANTY!` | `http://redir.atmcdn.pl/sc/o2/Eurozet/live/antyradio.livx` |
+| Radio ZET | `ZET` | `http://redir.atmcdn.pl/sc/o2/Eurozet/live/audio.livx` |
+| ESKA Łódź | `ESKA` | `http://ic1.smcdn.pl/2100-1.aac` |
+| Złote Przeboje | `ZŁOTE` | `https://radiostream.pl/tuba8918-1.mp3` |
+| Radio Plus | `PLUS` | `https://liveradio.timesa.pl/4100-1.aac/playlist.m3u8` |
+| Melo Radio | `MELO` | `http://ml04.cdn.eurozet.pl/mel-ldz.mp3` |
+| Eska Rock | `ESKA` | `http://ic1.smcdn.pl/5990-1.mp3` |
+| Radio Parada | `PARADA` | `http://stream4.nadaje.com:15274/live` |
+| Radio Żak | `ŻAK` | `http://poznan2.radio.pionier.net.pl:8000/pl/radiozak.ogg` |
+
+## Supported Yanosik radio stations
+
+| Station name | Card icon | Stream URL |
+| --- | --- | --- |
+| Radio Yanosik | `YANOSIK` | `https://stream.rcs.revma.com/7vhveccrnquvv` |
+| Radio Yanosik Rock | `ROCK` | `https://stream.rcs.revma.com/whxxccsdp7uvv` |
+| Radio Yanosik EDM | `EDM` | `https://stream.rcs.revma.com/s4exa6c6y33vv` |
+| Radio Yanosik Love | `LOVE` | `https://stream.rcs.revma.com/8fqn8rr6ktuvv` |
+| Radio Yanosik Road | `ROAD` | `https://stream.rcs.revma.com/4r4nzs58rquvv` |
+| Radio Yanosik Classic | `CLASSIC` | `https://stream.rcs.revma.com/vhxpw5w3rbpwv` |
+| Radio Yanosik 80s | `80S` | `https://stream.rcs.revma.com/uwey4ye0gfcwv` |
+| Radio Yanosik 90s | `90S` | `https://n17-eu.rcs.revma.com/v4d29stdpbpwv` |
+| Radio Yanosik Disco Polo | `DISCO POLO` | `https://stream.rcs.revma.com/4z2yaey3rbpwv` |
+| Radio Yanosik X-MAS | `X-MAS` | `https://stream.rcs.revma.com/b667d2c0qxcwv` |
 
 Radio Niepokalanów is not currently offered in the web app: both its AAC and
 MP3 playlist URLs failed to connect during playback testing. Add it back when a
@@ -42,7 +71,15 @@ for example `python test_stations_vlc.py --duration 30`.
 
 ## DEV and runtime on linux without containers with MQTT
 
-* Conda env: `conda activate py-radio-env-312`
+* Conda env: `conda activate py-radio-env-312` or uv 
+
+```
+curl -LsSf https://astral.sh/uv/install.sh | sh
+
+uv venv ~/py-radio-env-312 --python 3.12
+source ~/py-radio-env-312/bin/activate
+
+```
 
 ```
 mkdir -p ~/.config/py-radio/
